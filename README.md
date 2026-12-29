@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة litepolis_middleware_rate_limiter للغة APL
 
 مكتبة litepolis_middleware_rate_limiter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `litepolis_middleware_rate_limiter`.
